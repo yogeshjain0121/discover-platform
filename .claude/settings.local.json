@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python \"C:\\\\Users\\\\JainY\\\\AppData\\\\Roaming\\\\Claude\\\\local-agent-mode-sessions\\\\skills-plugin\\\\daf968cb-0a86-4ca1-9bc0-2c47a56d278b\\\\1c05db45-780b-4fce-9a3d-05d9c458ac46\\\\skills\\\\docx\\\\scripts\\\\office\\\\unpack.py\" \"C:\\\\Users\\\\JainY\\\\Downloads\\\\document.docx\" \"C:\\\\Users\\\\JainY\\\\Downloads\\\\unpacked_doc\")",
+      "Read(//c//**)",
+      "Read(//proc/**)",
+      "Bash('/c/Program Files/nodejs/npm.cmd' install)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash('/c/Program Files/nodejs/node.exe' node_modules/.bin/vite --version)",
+      "Bash('/c/Program Files/nodejs/npm.cmd' run dev -- --port 5173)",
+      "Bash(powershell.exe -Command \"Test-NetConnection -ComputerName localhost -Port 5173 -InformationLevel Quiet\")",
+      "Bash(powershell.exe -Command 'Get-NetTCPConnection -LocalPort 5173,5174 -ErrorAction SilentlyContinue | ForEach-Object { Stop-Process -Id $_.OwningProcess -Force -ErrorAction SilentlyContinue }; Write-Host '\\\\''done'\\\\''')",
+      "Bash(gh --version)",
+      "Bash(where gh:*)"
+    ]
+  }
+}

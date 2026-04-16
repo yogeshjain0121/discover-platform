@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Build outputs
+frontend/dist/
+backend/dist/
+
+# Database (seeded fresh on each deploy)
+backend/data.json
+
+# Environment files
+.env
+.env.local
+.env.production.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
